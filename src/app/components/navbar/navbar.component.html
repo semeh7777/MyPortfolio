@@ -1,0 +1,26 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <a href="#" class="nav-logo">
+      <span class="text-gradient">&lt; Portfolio /&gt;</span>
+    </a>
+
+    <div class="nav-links" [class.active]="isMenuOpen">
+      <a href="#hero" (click)="toggleMenu()">Home</a>
+      <a href="#about" (click)="toggleMenu()">About</a>
+      <a href="#skills" (click)="toggleMenu()">Skills</a>
+      <a href="#projects" (click)="toggleMenu()">Projects</a>
+      <a href="#experience" (click)="toggleMenu()">Experience</a>
+      <a href="#contact" (click)="toggleMenu()">Contact</a>
+      <a href="assets/Dridi-Semah-Resume.pdf" class="btn-cv" (click)="toggleMenu()">
+        Download CV
+        <span class="material-symbols-outlined">download</span>
+      </a>
+    </div>
+
+    <div class="menu-btn" (click)="toggleMenu()">
+      <span class="material-symbols-outlined">
+        {{ isMenuOpen ? 'close' : 'menu' }}
+      </span>
+    </div>
+  </div>
+</nav>

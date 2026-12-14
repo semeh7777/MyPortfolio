@@ -1,0 +1,90 @@
+<section class="skills-section section-container" id="skills">
+  <div class="section-header reveal-on-scroll">
+    <h2>My <span class="text-gradient">Skills</span></h2>
+    <div class="header-line"></div>
+    <p class="section-subtitle">A look at the technologies I work with</p>
+  </div>
+
+  <div class="skills-container">
+    <div class="skills-column">
+      <div class="skills-category glass-panel">
+        <div class="category-header">
+          <span class="material-symbols-outlined icon">language</span>
+          <h3>Frontend Development</h3>
+        </div>
+
+        <div class="skills-list">
+          @for (skill of frontendSkills; track skill.name) {
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-percent">{{ skill.level }}%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar" [style.width.%]="skill.level"></div>
+            </div>
+          </div>
+          }
+        </div>
+      </div>
+
+      <div class="skills-category glass-panel">
+        <div class="category-header">
+          <span class="material-symbols-outlined icon">smartphone</span>
+          <h3>Mobile Development</h3>
+        </div>
+
+        <div class="skills-list">
+          @for (skill of mobileSkills; track skill.name) {
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-percent">{{ skill.level }}%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar" [style.width.%]="skill.level" style="background: var(--accent-secondary)"></div>
+            </div>
+          </div>
+          }
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-column">
+      <div class="skills-category glass-panel">
+        <div class="category-header">
+          <span class="material-symbols-outlined icon">dns</span>
+          <h3>Backend & Databases</h3>
+        </div>
+
+        <div class="skills-list">
+          @for (skill of backendSkills; track skill.name) {
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-percent">{{ skill.level }}%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar" [style.width.%]="skill.level"
+                style="background: linear-gradient(90deg, #bb86fc, #03dac5)"></div>
+            </div>
+          </div>
+          }
+        </div>
+      </div>
+
+      <div class="skills-category glass-panel">
+        <div class="category-header">
+          <span class="material-symbols-outlined icon">build</span>
+          <h3>Tools & Others</h3>
+        </div>
+
+        <div class="tools-grid">
+          @for (tool of tools; track tool) {
+          <div class="tool-chip">{{ tool }}</div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+<!-- Splash Screen -->
+@if (isLoading) {
+<div class="splash-screen">
+  <div class="loader">
+    <div class="loader-circle"></div>
+    <div class="loader-text text-gradient">&lt; Loading /&gt;</div>
+  </div>
+</div>
+}
+
+<!-- Main Application Content -->
+<div class="app-layout" [class.content-visible]="!isLoading">
+  <app-navbar></app-navbar>
+
+  <main>
+    <app-hero></app-hero>
+    <app-about></app-about>
+    <app-skills></app-skills>
+    <app-projects></app-projects>
+    <app-experience></app-experience>
+    <app-contact></app-contact>
+  </main>
+
+  <app-footer></app-footer>
+  <app-scroll-top></app-scroll-top>
+</div>
+
+<router-outlet></router-outlet>

@@ -1,0 +1,26 @@
+<section class="experience-section section-container" id="experience">
+  <div class="section-header reveal-on-scroll">
+    <h2>My <span class="text-gradient">Journey</span></h2>
+    <div class="header-line"></div>
+    <p class="section-subtitle">Experience and education timeline</p>
+  </div>
+
+  <div class="timeline-container">
+    <div class="timeline-line"></div>
+
+    @for (exp of experiences; track exp.period; let i = $index) {
+    <div class="timeline-item" [class.left]="i % 2 === 0" [class.right]="i % 2 !== 0">
+      <div class="timeline-dot">
+        <span class="material-symbols-outlined">{{ exp.icon }}</span>
+      </div>
+
+      <div class="timeline-content glass-panel">
+        <div class="timeline-date">{{ exp.period }}</div>
+        <h3>{{ exp.role }}</h3>
+        <h4 class="text-gradient">{{ exp.company }}</h4>
+        <p>{{ exp.description }}</p>
+      </div>
+    </div>
+    }
+  </div>
+</section>
